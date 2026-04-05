@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta name="description" content="Simple Text Multiplier." />
+
+        <meta name="author" content="XDKOZ" />
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <link rel="stylesheet" href="./modules/styles/style.css" />
+        <title>~/multiplier</title>
+    </head>
+    <body>
+        <h1>Multiplier</h1>
+        <div class="inputSec">
+            <h2>INPUT</h2>
+
+            <div class="inputsWrapper">
+                <div class="inputs">
+                    <select id="typeSelection">
+                        <option value="lineBreak">lineBreak</option>
+                        <option value="Space">Space</option>
+                    </select>
+                    <div class="inputAndAmount">
+                        <input
+                            type="text"
+                            placeholder="type..."
+                            id="inputText"
+                        />
+                        <input
+                            type="number"
+                            placeholder="amount"
+                            id="inputAmount"
+                        />
+                    </div>
+                </div>
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+
+        <div class="outputSec">
+            <h2>OUTPUT</h2>
+            <div class="selection-panel">
+                <button id="copy-toClip">Copy</button>
+                <button id="selectAll">Select All</button>
+            </div>
+            <textarea class="output" readonly></textarea>
+        </div>
+
+        <script src="./modules/scripts/script.js"></script>
+    </body>
+</html>

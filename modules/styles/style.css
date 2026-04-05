@@ -1,0 +1,203 @@
+:root {
+    --bg-main: #091413;
+    --bg-sec: #285a48;
+    --text-color: #fff;
+    --border: #408a71;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100vh;
+    padding: 0.5rem;
+    font-family: Arial Sans-Serif;
+    background-color: var(--bg-main);
+}
+
+h1 {
+    text-align: center;
+    color: var(--text-color);
+    font-size: 1.8rem;
+    user-select: none;
+}
+
+.inputSec {
+    width: 100%;
+    margin-top: 1.2rem;
+    user-select: none;
+}
+
+.inputSec h2 {
+    width: 100%;
+    text-align: start;
+    padding-left: 0.5rem;
+    border-left: 0.8rem solid var(--border);
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+.inputsWrapper {
+    width: 100%;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.inputs {
+    width: 100%;
+    gap: 0.2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.inputs * {
+    padding: 0 0.5rem;
+}
+
+#typeSelection {
+    cursor: pointer;
+    width: 100%%;
+    color: grey;
+}
+
+.inputAndAmount {
+    width: 100%;
+    display: flex;
+    padding: 0;
+    gap: 0.2rem;
+}
+
+#inputText {
+    flex: 4;
+    width: 100%;
+    color: var(--text-color);
+}
+
+#inputAmount {
+    cursor: text;
+    width: 100%;
+    flex: 1.5;
+    color: var(--text-color);
+}
+
+.inputsWrapper select,
+.inputsWrapper input,
+.inputsWrapper button {
+    height: 3rem;
+    border-radius: 2rem;
+    border: none;
+    background-color: var(--bg-sec);
+    border-top: 0.5rem solid var(--border);
+    border-left: 0.5rem solid var(--border);
+}
+
+.inputsWrapper select:focus,
+.inputsWrapper input:focus,
+.inputsWrapper button:focus {
+    outline: none;
+}
+
+.inputsWrapper input::placeholder,
+.inputsWrapper button::placeholder {
+    color: grey;
+}
+
+#sendBtn {
+    width: 100%;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 200ms ease;
+}
+
+#sendBtn:active {
+    transform: scale(0.99);
+}
+
+.outputSec {
+    width: 100%;
+    height: 100%;
+    margin-top: 1.2rem;
+    position: relative;
+}
+
+.selection-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    gap: 0.2rem;
+    user-select: none;
+}
+
+.selection-panel * {
+    border-radius: 1.5rem;
+    background-color: var(--bg-sec);
+    border-top: 0.5rem solid var(--border);
+    border-left: 0.5rem solid var(--border);
+    border-bottom: 0rem solid transparent;
+    border-right: 0rem solid transparent;
+    cursor: pointer;
+    width: 5rem;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    transition: transform 200ms ease;
+}
+
+.selection-panel *:focus {
+    outline: none;
+}
+
+.selection-panel *:active {
+    transform: scale(0.9);
+}
+
+.outputSec h2 {
+    width: 100%;
+    text-align: start;
+    padding-left: 0.5rem;
+    border-left: 0.8rem solid var(--border);
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+.output {
+    margin-top: 1.5rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 0.3rem solid var(--border);
+    border-radius: 2rem;
+    overflow-y: auto;
+    padding: 0.5rem;
+    color: var(--text-color);
+    background-color: var(--bg-sec);
+}
+
+.output:focus {
+    outline: none;
+}
+
+@media (max-width: 300px) {
+    .selection-panel * {
+        border-radius: 0.1rem;
+        width: 2.5rem;
+        font-size: 0.7rem;
+        color: var(--text-color);
+    }
+}
+
+@media (max-width: 220px) {
+    .selection-panel * {
+        width: 1.8rem;
+        font-size: 0.5rem;
+    }
+}
